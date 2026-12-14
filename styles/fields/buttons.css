@@ -1,0 +1,31 @@
+button {
+    all: unset; /*tira o que tiver de configuração do botão*/
+    font-weight: 500;
+    color: var(--text-highlight);
+    padding: .75rem 1.5rem;
+    border-radius: .5rem;
+    cursor: pointer; /* mouse vira mãozinha*/
+
+    &.btn-primary {
+        color: white;
+        background-color: #E43A12;
+
+        &:hover,
+        &:focus { /*:focus - quando a seleção estiver via "teclado", mesmo que hover porém via tecla*/
+            background-color: #F3541C;
+
+        }
+    }
+
+    &.btn-secondary {
+        margin-left: auto;
+        border: 1px solid var(--text-highlight);
+
+        &:hover,
+        &:focus { /*:focus - quando a seleção estiver via "teclado", mesmo que hover porém via tecla*/
+            color: #E43A12;
+            outline: .25rem solid var(--surface-secondary); /*desenha uma linha de contorno por fora da borda dando ênfase*/
+
+        }
+    }
+}
